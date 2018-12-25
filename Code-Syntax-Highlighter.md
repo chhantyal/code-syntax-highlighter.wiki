@@ -12,6 +12,8 @@ Once installed, go to your Confluence page & follow these steps.
 - Select Code Syntax Highlighter & click `Insert`
 ![](https://pasteboard.co/HTq2d0N.png)
 - You can select your programming language & theme you want to use & save it.
-https://pasteboard.co/HTq3huW.png
+![](https://pasteboard.co/HTq3huW.png)
 - Write code or paste from Clipboard. Click on `edit` and then `preview` on the right side to view highlighted code. If everything is fine, save and publish.
-https://pasteboard.co/HTq5P4t.png
+![](https://pasteboard.co/HTq5P4t.png)
+
+If you face any issue, please create an issue or send me email on nkchhantyal [at] gmail.com
